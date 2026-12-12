@@ -99614,12 +99614,12 @@
   "kind": "ex",
   "speaker": "narrator",
   "voice": "XF",
-  "hanzi": "這通棚分你帶轉去。",
-  "pinyin": "iaˋ tungˊ pangˇ bunˊ nˇ dai zonˋ hi.",
-  "spoken": "iaˋ tungˊ pangˇ bunˊ nˇ dai zonˋ hi.",
-  "ipa": "ia_31 tʰ-uŋ_24 pʰ-aŋ_11 p-un_24 n̩_11 t-ai_55 t͡s-on_31 h-i_55",
+  "hanzi": "紅粄通棚分阿婆帶轉去。",
+  "pinyin": "fungˇ banˋ tungˊ pangˇ bunˊ aˊ poˇ dai zonˋ hi.",
+  "spoken": "fungˇ banˋ tungˊ pangˇ bunˇ aˊ poˇ dai zonˋ hi.",
+  "ipa": "f-uŋ_11 p-an_31 tʰ-uŋ_24 pʰ-aŋ_11 p-un_11 a_24 pʰ-o_11 t-ai_55 t͡s-on_31 h-i_55",
   "file": "sixian/ex/P38-f02.m4a",
-  "hash": "2629b21c0b77d66e"
+  "hash": "a7781955f3a9cab6"
  },
  "sixian/ex/P38-f03": {
   "kind": "ex",
@@ -99647,12 +99647,12 @@
   "kind": "ex",
   "speaker": "narrator",
   "voice": "XF",
-  "hanzi": "入門愛同爺哀問安。",
-  "pinyin": "ngib munˇ oi tungˇ iaˇ oiˊ mun onˊ.",
-  "spoken": "ngib munˇ oi tungˇ iaˇ oiˇ mun onˊ.",
-  "ipa": "ŋ-ip_5 m-un_11 oi_55 tʰ-uŋ_11 ia_11 oi_11 m-un_55 on_24",
+  "hanzi": "𠊎逐日同阿公問安。",
+  "pinyin": "ngaiˇ dagˋ ngidˋ tungˇ aˊ gungˊ mun onˊ.",
+  "spoken": "ngaiˇ dagˋ ngidˋ tungˇ aˇ gungˇ mun onˊ.",
+  "ipa": "ŋ-ai_11 t-ak_2 ŋ-it_2 tʰ-uŋ_11 a_11 k-uŋ_11 m-un_55 on_24",
   "file": "sixian/ex/P38-f05.m4a",
-  "hash": "16e7cd85952b205e"
+  "hash": "08615f72c1ec9fe6"
  },
  "sixian/ex/P38-t01": {
   "kind": "ex",
@@ -100406,12 +100406,12 @@
   "kind": "ex",
   "speaker": "narrator",
   "voice": "XF",
-  "hanzi": "佢做事當伶俐。",
-  "pinyin": "giˇ zo se dongˊ langˇ li.",
-  "spoken": "giˇ zo se dongˊ langˇ li.",
-  "ipa": "k-i_11 t͡s-o_55 s-e_55 t-oŋ_24 l-aŋ_11 l-i_55",
+  "hanzi": "阿明做事伶俐無？",
+  "pinyin": "aˊ minˇ zo se langˇ li moˇ?",
+  "spoken": "aˊ minˇ zo se langˇ li moˇ?",
+  "ipa": "a_24 m-in_11 t͡s-o_55 s-e_55 l-aŋ_11 l-i_55 m-o_11",
   "file": "sixian/ex/P45-f04.m4a",
-  "hash": "d0ea8bb09ec298b0"
+  "hash": "0f447fb4f87acda5"
  },
  "sixian/ex/P45-f05": {
   "kind": "ex",
@@ -100648,12 +100648,12 @@
   "kind": "ex",
   "speaker": "narrator",
   "voice": "XF",
-  "hanzi": "請問你貴姓？",
-  "pinyin": "qiangˋ mun nˇ gui xiang?",
-  "spoken": "qiangˋ mun nˇ gui xiang?",
-  "ipa": "t͡ɕʰ-iaŋ_31 m-un_55 n̩_11 k-ui_55 ɕ-iaŋ_55",
+  "hanzi": "𠊎姓劉，請問你貴姓？",
+  "pinyin": "ngaiˇ xiang liuˇ, qiangˋ mun nˇ gui xiang?",
+  "spoken": "ngaiˇ xiang liuˇ, qiangˋ mun nˇ gui xiang?",
+  "ipa": "ŋ-ai_11 ɕ-iaŋ_55 l-iu_11 ， t͡ɕʰ-iaŋ_31 m-un_55 n̩_11 k-ui_55 ɕ-iaŋ_55",
   "file": "sixian/ex/P47-t01.m4a",
-  "hash": "c4887e9856dfb849"
+  "hash": "a3762eb144c35741"
  },
  "sixian/ex/P47-t02": {
   "kind": "ex",
@@ -101055,12 +101055,12 @@
   "kind": "ex",
   "speaker": "narrator",
   "voice": "XF",
-  "hanzi": "新娘生來矮細，當得人惜。",
-  "pinyin": "xinˊ ngiongˇ sangˊ loiˇ aiˋ se, dongˊ dedˋ nginˇ xiagˋ.",
-  "spoken": "xinˊ ngiongˇ sangˊ loiˇ aiˋ se, dongˊ dedˋ nginˇ xiagˋ.",
-  "ipa": "ɕ-in_24 ŋ-ioŋ_11 s-aŋ_24 l-oi_11 ai_31 s-e_55 ， t-oŋ_24 t-et_2 ŋ-in_11 ɕ-iak_2",
+  "hanzi": "阿英比阿明較矮細。",
+  "pinyin": "aˊ inˊ biˋ aˊ minˇ ka aiˋ se.",
+  "spoken": "aˇ inˊ biˋ aˊ minˇ ka aiˋ se.",
+  "ipa": "a_11 in_24 p-i_31 a_24 m-in_11 kʰ-a_55 ai_31 s-e_55",
   "file": "sixian/ex/P51-f03.m4a",
-  "hash": "fe7ab018d2d243bc"
+  "hash": "0210acd90b25114b"
  },
  "sixian/ex/P51-f04": {
   "kind": "ex",
